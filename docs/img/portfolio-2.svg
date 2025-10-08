@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs>
+    <linearGradient id="portfolioGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E74C3C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C0392B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#portfolioGrad2)"/>
+  
+  <!-- App mockup -->
+  <rect x="50" y="20" width="200" height="160" rx="15" fill="#2c3e50"/>
+  <rect x="60" y="30" width="180" height="140" fill="#ecf0f1"/>
+  
+  <!-- App header -->
+  <rect x="60" y="30" width="180" height="20" fill="#34495e"/>
+  <circle cx="70" cy="40" r="3" fill="#e74c3c"/>
+  <circle cx="80" cy="40" r="3" fill="#f39c12"/>
+  <circle cx="90" cy="40" r="3" fill="#2ecc71"/>
+  
+  <!-- App content -->
+  <rect x="70" y="60" width="160" height="12" fill="#3498db"/>
+  <rect x="70" y="80" width="80" height="30" fill="#9b59b6" opacity="0.8"/>
+  <rect x="160" y="80" width="70" height="30" fill="#1abc9c" opacity="0.8"/>
+  
+  <!-- Bottom elements -->
+  <rect x="70" y="120" width="160" height="8" fill="#95a5a6"/>
+  <rect x="70" y="135" width="120" height="8" fill="#95a5a6"/>
+  <rect x="70" y="150" width="140" height="8" fill="#95a5a6"/>
+  
+  <!-- Text -->
+  <text x="150" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="white" font-weight="bold">App Corporativa</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sello de seguridad">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00c896"/>
+      <stop offset="100%" stop-color="#004aad"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="16" fill="none"/>
+  <!-- Escudo -->
+  <path d="M64 18c14 10 28 10 36 10v34c0 26-19 42-36 48-17-6-36-22-36-48V28c8 0 22 0 36-10z" fill="url(#grad)" stroke="#ffffff" stroke-width="2"/>
+  <!-- Candado -->
+  <rect x="48" y="58" width="32" height="28" rx="6" fill="#ffffff" opacity="0.95"/>
+  <path d="M52 58v-6c0-8 6-14 12-14s12 6 12 14v6" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="64" cy="72" r="6" fill="#004aad"/>
+  <rect x="62" y="72" width="4" height="8" rx="2" fill="#004aad"/>
+  <!-- Texto -->
+  <text x="64" y="108" text-anchor="middle" font-family="Segoe UI, Tahoma, Geneva, Verdana, sans-serif" font-size="12" fill="#ffffff" opacity="0.9">Datos protegidos</text>
+</svg>
